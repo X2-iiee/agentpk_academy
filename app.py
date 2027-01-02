@@ -79,7 +79,7 @@ with st.sidebar:
 filtered_df = df[df["sector"].isin(sector_filter)]
 
 # Header
-st.title("🇵🇰 Pakistan Popular Academic Institutes — AI Dashboard")
+st.title("Pakistan Popular Academic Institutes — AI Agent")
 st.caption("Strict Popular-List Mode • Detailed faculty, departments, admissions & analytics powered by Groq")
 
 # Tabs for Interactive Dashboard Experience
