@@ -7,7 +7,7 @@ from agent import get_groq_client, stream_institute_response, DEFAULT_MODEL
 load_dotenv()
 
 st.set_page_config(
-    page_title="Pakistan Popular Institutes AI Dashboard",
+    page_title="Pakistan Popular Institutes AI Agent",
     page_icon="🎓",
     layout="wide",
     initial_sidebar_state="expanded",
